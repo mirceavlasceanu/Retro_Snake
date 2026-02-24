@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Retro Snake</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="layout">
+      <section class="game-panel">
+        <h1>RETRO SNAKE</h1>
+        <canvas id="game" width="480" height="480" aria-label="Retro Snake Game"></canvas>
+        <div class="hud">
+          <p>Score: <span id="score">0</span></p>
+          <p>High Score: <span id="highScore">0</span></p>
+          <p class="tip">Move with Arrow Keys or WASD • Press <kbd>Space</kbd> to start/restart</p>
+        </div>
+      </section>
+
+      <aside class="scoreboard-panel">
+        <h2>Local Scoreboard</h2>
+        <form id="nameForm" autocomplete="off">
+          <label for="playerName">Player Name</label>
+          <input id="playerName" maxlength="16" placeholder="Player" />
+        </form>
+        <ol id="scoreboard" class="scoreboard"></ol>
+      </aside>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
